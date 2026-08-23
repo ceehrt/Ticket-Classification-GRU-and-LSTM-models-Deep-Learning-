@@ -20,6 +20,10 @@ The ticket descriptions are preprocessed and transformed into a format suitable 
 ## Results
 
 The performance of the models is evaluated using classification metrics such as accuracy, precision, recall, and F1-score.
+| Model | Accuracy |
+|------|------:|
+| LSTM | 93.27% |
+| GRU | 92.90% |
 
 ## Technologies
 
