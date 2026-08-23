@@ -1,8 +1,21 @@
-# Ticket-Classification-GRU-and-LSTM-models-Deep-Learning
-Deep learning-based helpdesk ticket classification using NLP, LSTM, and GRU models.
-# Deep Learning Ticket Classification
+# Ticket Classification using GRU and LSTM
 
-This project applies Natural Language Processing (NLP) and deep learning techniques to automatically classify helpdesk tickets.
+This project applies Natural Language Processing (NLP) and deep learning
+techniques to automatically classify IT helpdesk tickets using Long Short-Term
+Memory (LSTM) and Gated Recurrent Unit (GRU) models.
+
+This work is part of my research presented at WCAIAA2025 and published in
+Springer's Lecture Notes in Networks and Systems.
+
+## Publication
+
+**Title:** Enhanced Ticket Classification using NLP and Deep Learning for IT Helpdesk Support Systems
+
+- **Published in:** Springer, Lecture Notes in Networks and Systems
+- **Conference:** The 6th World Conference on Artificial Intelligence: Advances and Applications (WCAIAA 2025)
+- **Date:** 17–18 May 2025
+- **Advisor:** Dr. Saranya Selvarangan
+- **DOI:** https://doi.org/10.1007/978-3-032-13806-4_14
 
 ## Models
 
@@ -15,15 +28,27 @@ The project uses the Automatic Ticket Classification dataset from Kaggle.
 
 ## Methodology
 
-The ticket descriptions are preprocessed and transformed into a format suitable for deep learning models. LSTM and GRU models are then trained and evaluated for ticket classification.
+The ticket descriptions are preprocessed and transformed into a format
+suitable for deep learning classification. LSTM and GRU models are then
+trained and evaluated to compare their classification performance.
+
+**Research workflow:**
+
+Data Loading → Data Preparation → Modelling → Model Evaluation
 
 ## Results
 
-The performance of the models is evaluated using classification metrics such as accuracy, precision, recall, and F1-score.
-| Model | Accuracy |
-|------|------:|
-| LSTM | 93.27% |
-| GRU | 92.90% |
+The models are evaluated using ROC-AUC, accuracy, precision, recall, and
+F1-score.
+
+|                 Model            | Test Accuracy |
+|----------------------------------|---------------|
+| **LSTM (Tuned Hyperparameters)** | **93.27%**    |
+| LSTM                             |     92.77%    |
+| GRU (Tuned Hyperparameters)      |     92.90%    |
+| GRU                              |     93.02%    |
+
+The tuned LSTM model achieved the highest test accuracy of **93.27%**.
 
 ## Technologies
 
@@ -33,4 +58,4 @@ The performance of the models is evaluated using classification metrics such as 
 - Pandas
 - NumPy
 - Scikit-learn
-- NLP
+- Natural Language Processing (NLP)
