@@ -69,3 +69,6 @@ These results correspond to the experimental environment used at the time of pub
 * GRU (Gated Recurrent Unit)
 * GridSearchCV for Hyperparameter Tuning
 
+## Author
+Orapin Pakkarapanit and Dr.Saranya Selvarangan
+
