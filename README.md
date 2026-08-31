@@ -55,10 +55,17 @@ These results correspond to the experimental environment used at the time of pub
 
 ## Technologies
 
-- Python
-- Jupyter Notebook
-- TensorFlow / Keras
-- Pandas
-- NumPy
-- Scikit-learn
-- Natural Language Processing (NLP)
+* Python 3.12.7
+* Jupyter Notebook
+* TensorFlow 2.18.0
+* Keras 3.9.0
+* SciKeras 0.13.0
+* scikit-learn 1.5.1
+* NumPy 1.26.4
+* Pandas
+* Natural Language Processing (NLP)
+* Deep Learning
+* LSTM (Long Short-Term Memory)
+* GRU (Gated Recurrent Unit)
+* GridSearchCV for Hyperparameter Tuning
+
